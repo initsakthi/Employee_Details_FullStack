@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "67f92cfa08fba63459c63505"
+  },
+  "id": 1,
+  "name": "Kuppubalaji",
+  "baseSalary": 50000,
+  "hra": 10000,
+  "da": 5000,
+  "incomeTax": 4000,
+  "lic": 1500,
+  "providentFund": 6000,
+  "grossPay": 65000,
+  "deductions": 11500,
+  "netPay": 53500
+},
+{
+  "_id": {
+    "$oid": "67f92cfa08fba63459c63506"
+  },
+  "id": 2,
+  "name": "Jane Smith",
+  "baseSalary": 60000,
+  "hra": 12000,
+  "da": 6000,
+  "incomeTax": 6000,
+  "lic": 2500,
+  "providentFund": 7200,
+  "grossPay": 78000,
+  "deductions": 15700,
+  "netPay": 62300
+},
+{
+  "_id": {
+    "$oid": "67f92cfa08fba63459c63507"
+  },
+  "id": 3,
+  "name": "Alice Johnson",
+  "baseSalary": 55000,
+  "hra": 11000,
+  "da": 5500,
+  "incomeTax": 5000,
+  "lic": 2000,
+  "providentFund": 6500,
+  "grossPay": 71500,
+  "deductions": 13500,
+  "netPay": 58000
+}]
